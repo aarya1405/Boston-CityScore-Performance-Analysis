@@ -1,1 +1,52 @@
-# Boston-CityScore-Performance-Analysis
+**Methodology & Technical Approach**
+
+- Analyzed global and U.S. work arrangement trends using datasets from the WFH Research database
+- Examined long-term changes in Full Remote, Hybrid, and Full Onsite work models from pre-COVID through post-pandemic periods
+- Cleaned and structured survey-based and aggregated datasets by:
+    - Standardizing time formats and industry labels
+    - Handling missing and inconsistent survey responses
+    - Aligning multiple datasets for temporal and categorical comparison
+- Conducted long-run trend analysis to measure structural changes in remote work adoption
+- Identified sharp pandemic-driven spikes in WFH followed by post-2021 stabilization
+- Observed hybrid work converging toward a long-term equilibrium (~30%)
+- Performed industry-level analysis to compare WFH adoption across sectors
+- Identified high-WFH industries such as Information, Finance, and Professional Services
+- Identified low-WFH industries such as Hospitality, Retail, and Food Services
+- Applied clustering techniques to group industries into High, Medium, and Low WFH adoption categories
+- Conducted city-level comparisons across major U.S. metro areas
+- Compared WFH adoption trends in Bay Area, Chicagoland, DC, and Los Angeles
+- Observed consistent post-pandemic declines while remaining above pre-COVID levels
+- Analyzed employee preference and behavioral survey data
+- Compared productivity, work-life balance, sleep quality, and stress levels across work models
+- Identified higher reported productivity, better work-life balance, and improved sleep among WFH-preferring employees
+- Observed higher perceived structure but slightly higher stress among office-preferring workers
+- Performed correlation analysis on micro-level factors influencing WFH preference
+- Identified strong positive correlations with:
+    - Work-life balance
+    - Quality time
+    - Better sleep
+- Found weaker influence from demographic variables such as age
+- Conducted ROI and cost-benefit analysis across work models
+- Compared real-estate costs, IT infrastructure, productivity, and employee satisfaction
+- Identified hybrid (≈50%) as the most cost-effective and balanced long-term model
+- Implemented ARIMA-based time-series forecasting to project future work arrangement trends
+- Forecasted:
+    - Full Remote stabilizing around 11–12%
+    - Hybrid Work stabilizing around 26–27%
+- Validated hybrid work as the dominant long-term structure
+- Developed advanced visualizations to communicate findings:
+    - Time-series trend plots with annotations
+    - Industry and city comparison charts
+    - Correlation heatmaps
+    - Stacked work-arrangement distributions
+    - Forecast visualizations with confidence ranges
+- Consolidated findings into a structured analytical report emphasizing workforce strategy, productivity, and organizational planning
+
+**Technical Emphasis**
+
+- Survey data analysis and preprocessing
+- Long-run trend and structural shift analysis
+- Industry and geographic segmentation
+- Correlation analysis and clustering
+- Time-series forecasting (ARIMA)
+- Policy-driven data visualization and storytelling
